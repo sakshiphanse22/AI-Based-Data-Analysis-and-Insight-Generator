@@ -23,6 +23,10 @@ The project is divided into two phases:
 - Connected the chatbot to processed CSV files.
 - Generated explanations based on the available dataset information.
 
+  <img width="1842" height="856" alt="chatbot 1" src="https://github.com/user-attachments/assets/b7e8b79f-3226-4974-a5e7-c317a5f3fc02" />
+  <img width="1012" height="661" alt="chatbot 2" src="https://github.com/user-attachments/assets/a29d3acb-4db1-4f97-968a-ac886baffd29" />
+
+
 ## Technologies Used
 
 - **Programming:** Python
